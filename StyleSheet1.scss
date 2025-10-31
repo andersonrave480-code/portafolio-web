@@ -1,0 +1,52 @@
+﻿/* Estilos para la página de proyectos */
+.project-placeholder {
+    border: 2px dashed #dee2e6;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-placeholder:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.modal-content {
+    border: none;
+    border-radius: 10px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Asegurar que el navbar no cubra el contenido */
+.container.mt-5.pt-5 {
+    margin-top: 100px !important;
+}
+
+/* Estilos para badges */
+.badge {
+    font-size: 0.8em;
+    padding: 0.5em 0.8em;
+}
+
+/* Stats en proyectos */
+.stats {
+    margin-top: 15px;
+}
+
+/* Botones de TikTok */
+.btn-primary {
+    background: linear-gradient(135deg, #69C9D0 0%, #EE1D52 100%);
+    border: none;
+    padding: 10px 20px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5ab8bf 0%, #d11a48 100%);
+    transform: translateY(-2px);
+}
